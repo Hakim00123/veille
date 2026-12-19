@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-19T16:29:05+00:00",
+ "genere_le": "2026-12-19T20:51:08+00:00",
  "fenetre_jours": 30,
  "nb_flux": 66,
- "nb_flux_en_erreur": 15,
+ "nb_flux_en_erreur": 14,
  "nb_articles": 463,
  "chunks": [
   "chunk-01.json",
@@ -29,11 +29,6 @@
    "source": "The Evidence-Based Investor",
    "url": "http://www.evidenceinvestor.co.uk/feed/",
    "erreur": "ConnectionError: HTTPConnectionPool(host='www.evidenceinvestor.co.uk', port=80): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPConnection(host='www.evidenceinvestor.co.uk',"
-  },
-  {
-   "source": "Ness Labs",
-   "url": "https://nesslabs.com/feed",
-   "erreur": "ConnectTimeout: HTTPSConnectionPool(host='nesslabs.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='nesslabs.com', port=443) at 0x7fed7081d1c"
   },
   {
    "source": "HR Executive",
