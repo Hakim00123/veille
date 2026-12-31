@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-31T04:54:57+00:00",
+ "genere_le": "2026-12-31T13:51:37+00:00",
  "fenetre_jours": 30,
  "nb_flux": 66,
  "nb_flux_en_erreur": 14,
- "nb_articles": 430,
+ "nb_articles": 431,
  "chunks": [
   "chunk-01.json",
   "chunk-02.json",
