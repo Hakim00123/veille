@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01T05:15:13+00:00",
+ "genere_le": "2027-01-01T14:28:26+00:00",
  "fenetre_jours": 30,
  "nb_flux": 66,
  "nb_flux_en_erreur": 6,
@@ -26,9 +26,9 @@
    "erreur": "ConnectionError: HTTPConnectionPool(host='www.evidenceinvestor.co.uk', port=80): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPConnection(host='www.evidenceinvestor.co.uk',"
   },
   {
-   "source": "Raptitude",
-   "url": "http://www.raptitude.com/feed/",
-   "erreur": "HTTPError: 520 Server Error: <none> for url: https://www.raptitude.com/feed/"
+   "source": "Ness Labs",
+   "url": "https://nesslabs.com/feed",
+   "erreur": "ConnectTimeout: HTTPSConnectionPool(host='nesslabs.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='nesslabs.com', port=443) at 0x7f7f3930341"
   },
   {
    "source": "HR Executive",
